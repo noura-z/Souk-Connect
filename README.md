@@ -7,17 +7,12 @@ Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA,
 
 | Nom | Compte GitHub | Rôle au TP1 |
 |---|---|---|
-| Prénom NOM | @compte1 | pilote |
-| Prénom NOM | @compte2 | copilote |
+| Noura Zahraoui | @noura-z | Pilote et copilote (travail individuel) |
+
 
 ## Installer le projet
 
-```bash
-git clone https://github.com/<compte>/soukconnect.git
-cd soukconnect
-python -m venv .venv
-# Windows (PowerShell) : .venv\Scripts\Activate.ps1
-# Linux / macOS        : source .venv/bin/activate
+.venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 

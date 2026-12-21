@@ -7,7 +7,7 @@ from decimal import Decimal
 
 from soukconnect.cooperative import Cooperative
 from soukconnect.exceptions import QuantiteInvalide, StockInsuffisant
-from soukconnect.outils import arrondir
+from soukconnect.outils import arrondir, formater_prix
 
 MOTIF_SKU = re.compile(r"^[A-Z]{3}-[0-9]{2,4}$")  # ex. ARG-250, TAP-01
 
@@ -115,3 +115,6 @@ class Produit:
             f"{type(self).__name__}(sku={self._sku!r}, nom={self._nom!r}, "
             f"prix=Decimal('{self._prix}'), stock={self._stock})"
         )
+
+    def __str__(self) -> str:
+        return f"{self.nom} - {formater_prix(self.prix)} (stock : {self.stock})"
